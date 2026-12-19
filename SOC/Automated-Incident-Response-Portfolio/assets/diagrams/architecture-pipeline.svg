@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 280" width="1160" height="280">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="100%" stop-color="#0b1326"/>
+    </linearGradient>
+    <linearGradient id="nodeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131e36"/>
+      <stop offset="100%" stop-color="#0c1528"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="280" rx="14" fill="url(#bgGrad)" stroke="#1e293b"/>
+  <text x="28" y="36" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700">
+    AIR-SOAR — End-to-End Automated Incident Response &amp; Threat Intelligence Pipeline
+  </text>
+  <text x="28" y="56" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="12">
+    Windows 11 Native • Offline Demo + Optional Live TI • Dry-Run Default &amp; Human-Approved Containment
+  </text>
+
+  <!-- Row 1 -->
+  <g transform="translate(28,82)">
+    <rect width="200" height="72" rx="10" fill="url(#nodeGrad)" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="14" y="26" fill="#38bdf8" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">1. Alert Intake</text>
+    <text x="14" y="45" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="11">JSON, CSV, WinEvent XML</text>
+    <text x="14" y="60" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="10">SHA-256 Dedup &amp; Raw Vault</text>
+  </g>
+  <line x1="228" y1="118" x2="256" y2="118" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(258,82)">
+    <rect width="200" height="72" rx="10" fill="url(#nodeGrad)" stroke="#3b82f6" stroke-opacity="0.5"/>
+    <text x="14" y="26" fill="#60a5fa" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">2. IOC Extraction</text>
+    <text x="14" y="45" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="11">IPv4/IPv6, Domain, URL, Hash</text>
+    <text x="14" y="60" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="10">Private-IP Neutrality &amp; Refang</text>
+  </g>
+  <line x1="458" y1="118" x2="486" y2="118" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(488,82)">
+    <rect width="200" height="72" rx="10" fill="url(#nodeGrad)" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="14" y="26" fill="#38bdf8" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">3. Threat Intelligence</text>
+    <text x="14" y="45" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="11">VT v3, AbuseIPDB, URLhaus</text>
+    <text x="14" y="60" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="10">SQLite TTL Cache &amp; Offline Demo</text>
+  </g>
+  <line x1="688" y1="118" x2="716" y2="118" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(718,82)">
+    <rect width="200" height="72" rx="10" fill="url(#nodeGrad)" stroke="#f59e0b" stroke-opacity="0.55"/>
+    <text x="14" y="26" fill="#fcd34d" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">4. Risk Engine (0–100)</text>
+    <text x="14" y="45" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="11">8 Weighted Context Factors</text>
+    <text x="14" y="60" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="10">Low / Med / High / Critical</text>
+  </g>
+  <line x1="918" y1="118" x2="946" y2="118" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(948,82)">
+    <rect width="184" height="72" rx="10" fill="url(#nodeGrad)" stroke="#ef4444" stroke-opacity="0.55"/>
+    <text x="14" y="26" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">5. Incident Lifecycle</text>
+    <text x="14" y="45" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="11">10-Stage SOAR Workflow</text>
+    <text x="14" y="60" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="10">New → Contained → Closed</text>
+  </g>
+
+  <!-- Connector down to Row 2 -->
+  <path d="M1040,154 L1040,174 L128,174 L128,186" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+
+  <!-- Row 2 -->
+  <g transform="translate(28,188)">
+    <rect width="248" height="70" rx="10" fill="url(#nodeGrad)" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="14" y="24" fill="#38bdf8" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">6. Investigation Playbooks (5)</text>
+    <text x="14" y="43" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="11">IP, File (hashlib/YARA), Process (psutil)</text>
+    <text x="14" y="58" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="10">Brute-Force &amp; URL/Domain</text>
+  </g>
+  <line x1="276" y1="223" x2="306" y2="223" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(308,188)">
+    <rect width="248" height="70" rx="10" fill="url(#nodeGrad)" stroke="#10b981" stroke-opacity="0.5"/>
+    <text x="14" y="24" fill="#6ee7b7" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">7. Evidence Vault</text>
+    <text x="14" y="43" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="11">SHA-256 Chain of Custody</text>
+    <text x="14" y="58" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="10">Tamper Detection &amp; Manifest Export</text>
+  </g>
+  <line x1="556" y1="223" x2="586" y2="223" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(588,188)">
+    <rect width="260" height="70" rx="10" fill="url(#nodeGrad)" stroke="#f97316" stroke-opacity="0.55"/>
+    <text x="14" y="24" fill="#fdba74" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">8. Approvals &amp; Response</text>
+    <text x="14" y="43" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="11">Dry-Run Default + Human Approval</text>
+    <text x="14" y="58" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="10">Firewall, Quarantine, Rollback &amp; Notify</text>
+  </g>
+  <line x1="848" y1="223" x2="878" y2="223" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(880,188)">
+    <rect width="252" height="70" rx="10" fill="url(#nodeGrad)" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="14" y="24" fill="#38bdf8" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">9. Timeline &amp; Reports</text>
+    <text x="14" y="43" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="11">ReportLab PDF (12 Sections) / CSV / JSON</text>
+    <text x="14" y="58" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="10">7 SOC Reports &amp; Immutable Audit Trail</text>
+  </g>
+</svg>

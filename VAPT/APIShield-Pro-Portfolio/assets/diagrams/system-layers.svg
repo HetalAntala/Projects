@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540" role="img" aria-label="APIShield Pro Layered System Architecture">
+  <rect width="1000" height="540" rx="16" fill="#060d1b" stroke="#1e3154" stroke-width="2"/>
+  <text x="500" y="40" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700">APIShield Pro — Layered System Architecture</text>
+  <text x="500" y="63" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">Strict isolation across presentation, API security controls, domain testing engines, and SQLite persistence</text>
+
+  <rect x="60" y="88" width="880" height="68" rx="10" fill="#0f1c33" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="84" y="116" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">PRESENTATION LAYER</text>
+  <text x="84" y="139" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="13">React 18 + Vite 6 · 14 Sidebar Workspaces · Recharts Visualizations · Lucide Icons · Dark Cyber-Navy UI · RBAC Views</text>
+
+  <rect x="60" y="170" width="880" height="68" rx="10" fill="#0f1c33" stroke="#a855f7" stroke-width="1.5"/>
+  <text x="84" y="198" fill="#c084fc" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">REST API &amp; HARDENING LAYER</text>
+  <text x="84" y="221" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="13">Flask 3.1 (25 Blueprints) · Pydantic v2 · bcrypt · JWT + UserSession + CSRF · Login 429 Limiter · Security Headers · Containment</text>
+
+  <rect x="60" y="254" width="280" height="106" rx="10" fill="#0f1c33" stroke="#10b981" stroke-width="1.5"/>
+  <text x="80" y="282" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">DISCOVERY &amp; SCOPE</text>
+  <text x="80" y="306" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12">OpenAPI 3.0/3.1 &amp; Postman Parsers</text>
+  <text x="80" y="325" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">3-Pane Request Builder + cURL</text>
+  <text x="80" y="344" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Fail-Closed SSRF/DNS/Port Guard</text>
+
+  <rect x="360" y="254" width="280" height="106" rx="10" fill="#0f1c33" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="380" y="282" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">SECURITY TEST ENGINES</text>
+  <text x="380" y="306" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12">Auth &amp; Multi-Identity BOLA/BFLA</text>
+  <text x="380" y="325" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">12 Non-Destructive Input Probes</text>
+  <text x="380" y="344" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">JWT · CORS · Headers · 429 · Fuzz</text>
+
+  <rect x="660" y="254" width="280" height="106" rx="10" fill="#0f1c33" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="680" y="282" fill="#f87171" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">EVIDENCE &amp; GOVERNANCE</text>
+  <text x="680" y="306" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12">Masked SHA-256 Evidence Vault</text>
+  <text x="680" y="325" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">OWASP API Top 10 &amp; CVSS v3.1</text>
+  <text x="680" y="344" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Retesting Gate + PDF/DOCX/CSV/JSON</text>
+
+  <rect x="60" y="376" width="880" height="68" rx="10" fill="#0f1c33" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="84" y="404" fill="#a5b4fc" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">PERSISTENCE LAYER (SQLite + SQLAlchemy 2.1 + Alembic + Fernet Secret Store)</text>
+  <text x="84" y="427" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12">21 Tables: User · Role · UserSession · APIProject · ScopeRule · APISpecification · Endpoint · APIRequest · APIResponse · Finding · Evidence · Retest · Report · AuditLog</text>
+
+  <rect x="60" y="458" width="880" height="54" rx="10" fill="#091122" stroke="#2c4675" stroke-width="1.5"/>
+  <text x="500" y="490" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">VERIFIED BY 52 BACKEND PYTEST + 20 FRONTEND VITEST TESTS + LIVE DEMO LAB · STANDALONE WINDOWS 11</text>
+</svg>
